@@ -4,6 +4,51 @@ Todos los cambios notables de este proyecto se documentan en este archivo.
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/);
 versiones según [SemVer](https://semver.org/lang/es/).
 
+## [2027-A.0] - 2026-12-02
+
+### Agregado
+
+- **daemon**: indicar el origen de cada comando reenviado a la extensión (`54257ff`)
+- **cli**: atajos de teclado globales, bandeja y registro rotativo (Ola 24) (`566fb7c`)
+- **conexion**: reconexión con espera exponencial en la extensión y en el cliente (QoL #608) (`0b979da`)
+
+### Cambiado
+
+- **cli**: tomar el contrato de línea de comandos y los textos en español de yutani (N-ECO-14) (`2bb0dd9`)
+
+### Corregido
+
+- **extension**: ejecutar los comandos en modo presentación y mostrar el estado en la vista del orador (`9dd88a2`)
+- **daemon**: explicar en el log los rechazos de emparejamiento y no bloquear por tokens vencidos (`73c894a`)
+- **mock-slides**: confirmar comandos como extensión y actualizar notas en todo salto (`f3320de`)
+- **mensajes**: unificar términos con el apunte en los textos docentes (Ola 43) (`9648cf1`)
+- **extension**: CSP explícito para que Firefox no convierta ws:// en wss:// (1.3.1) (`390b8ea`)
+- **seguridad**: la extensión se empareja, el PIN no va en el saludo y nada de páginas web (N-SLIDE-02…04) (`97510d1`)
+
+### Documentación
+
+- agregar especificación del cliente Android (`cdeea00`)
+- **readme**: actualizar información de contacto (`9527b09`)
+- seguridad del emparejamiento, atajos, bandeja y registro; los comandos locales sin --pin (Ola 24) (`5baa3c1`)
+- **readme**: limitaciones, códigos de salida y salida JSON (N-ECO-09) (`ce0def8`)
+- **manual**: instalar desde git y no desde la ruta local del docente (N-ECO-21) (`736a35e`)
+- **readme**: referencia generada de requisitos por sistema y comandos (N-ECO-09) (`b173888`)
+
+### Mantenimiento
+
+- **workflows**: actualizar actions a versiones con Node.js 24 (`ce6b501`)
+- **deps**: actualizar pin de yutani a 6e42d7ab (`b89faf0`)
+- **deps**: apuntar repositorios y dependencias a la organización INGCOM-UNRN (`b48aed7`)
+- **atajos**: revisar --notificar por los parámetros, no por el texto de --help (`6ea5649`)
+- **extension**: versión 1.3.0, alineada con el paquete (`aabe514`)
+- **deps**: subir cast-tools-common a ae23dd3 (seguridad, atajos, bandeja y registro de la Ola 24) (`1dc4c66`)
+- **mypy**: tipos del paquete sin errores y exigidos en el CI (`2c81d5a`)
+- **ruff**: reglas B (bugbear, sin B008) corregidas y exigidas en el CI (`624cb49`)
+- **deps**: sube yutani a cf49348 (problemas de YAML en español) y alinea fijaciones (`0e5feba`)
+- **deps**: subir yutani a 31f79c9 (taxonomía común de hallazgos) (`ae31cbf`)
+- **pyproject**: apuntar las URLs al repositorio real (N-ECO-11) (`b020008`)
+- **deps**: subir yutani a 4b99a42 (N-ECO-14) (`18737c6`)
+
 ## [1.3.2] - 2026-11-20
 
 ### Corregido
